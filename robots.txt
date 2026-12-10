@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://morningyaglorify68.github.io/kingdom-come-2-save-editor/sitemap.xml

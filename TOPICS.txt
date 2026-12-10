@@ -1,0 +1,15 @@
+kingdom-come-2
+kingdom-come-2-windows
+kingdom-come-2-offline
+kingdom-come-2-tool
+kingdom-come-windows
+kingdom-come-offline
+kingdom-come-tool
+kingdom-come-deliverance-2
+kcd2
+save-editor
+savegame
+kingdom-come-2-save-editor
+kingdom-come-2-config-editor
+kingdom-come-2-profile-manager
+kingdom-come-2-save-editor-windows
